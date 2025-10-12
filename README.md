@@ -81,15 +81,6 @@ Your project will be live at:
 
 https://<your-username>.github.io/silent-crop-predictor/
 
-📸 Screenshots
-
-(Add a few screenshots of your homepage, crops page, and prediction page here.)
-
-Example:
-
-![Home Page](images/homepage.png)
-![Crop Page](images/crops.png)
-
 🤝 Contributing
 
 If you’d like to contribute to improving this project:
