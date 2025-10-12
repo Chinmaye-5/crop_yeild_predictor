@@ -1,0 +1,52 @@
+/* ===== General Styles ===== */
+*{margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif;}
+body{scroll-behavior:smooth; background:#f5f7fa; color:#264653;}
+a{text-decoration:none; color:inherit;}
+ul{list-style:none;}
+button{cursor:pointer; border:none;}
+section{padding:6rem 1rem; max-width:1200px; margin:auto;}
+h2{text-align:center; margin-bottom:2rem; color:#264653;}
+
+/* ===== Navbar ===== */
+header{position:fixed; width:100%; top:0; left:0; background:rgba(255,255,255,0.97); box-shadow:0 5px 20px rgba(0,0,0,0.1); z-index:1000;}
+nav{max-width:1200px; margin:auto; display:flex; justify-content:space-between; align-items:center; padding:1rem;}
+nav .logo{font-weight:700; font-size:1.6rem; color:#2a9d8f;}
+nav ul{display:flex; gap:1.5rem;}
+nav ul li a{padding:0.5rem 0; transition:0.3s; color:#264653; font-weight:500;}
+nav ul li a:hover, .active-link{color:#f4a261;}
+
+/* ===== Hero ===== */
+.hero{height:100vh; background:linear-gradient(rgba(42,157,143,0.5), rgba(42,157,143,0.5)), url('images/hero.jpg') center/cover no-repeat; display:flex; justify-content:center; align-items:center; color:#fff; text-align:center; flex-direction:column; animation:fadeIn 1.5s ease-in-out;}
+.hero h1{font-size:3rem; margin-bottom:1rem; text-shadow:0 3px 10px rgba(0,0,0,0.5);}
+.hero p{font-size:1.2rem; margin-bottom:2rem; text-shadow:0 2px 6px rgba(0,0,0,0.5);}
+.hero button{padding:0.8rem 2rem; background:#f4a261; color:#fff; font-weight:600; border-radius:10px; transition:0.3s;}
+.hero button:hover{background:#e07b4a;}
+
+/* ===== Features Section ===== */
+.features{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:2rem;}
+.feature-card{padding:2rem; background:rgba(255,255,255,0.95); border-radius:15px; box-shadow:0 10px 25px rgba(0,0,0,0.1); transition:0.3s; text-align:center;}
+.feature-card:hover{transform:translateY(-10px); box-shadow:0 15px 30px rgba(0,0,0,0.15);}
+.feature-card img{width:80px; margin-bottom:1rem;}
+
+/* ===== Images Section ===== */
+.image-section{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:2rem; margin-top:3rem;}
+.image-section img{width:100%; border-radius:15px; box-shadow:0 10px 25px rgba(0,0,0,0.15); transition:0.3s;}
+.image-section img:hover{transform:scale(1.05);}
+
+/* ===== FAQ Section ===== */
+.faq-item{margin-bottom:1.5rem; border-bottom:1px solid #ddd; padding-bottom:1rem;}
+.faq-item h3{cursor:pointer; color:#2a9d8f; transition:0.3s;}
+.faq-item h3:hover{color:#f4a261;}
+.faq-item p{display:none; margin-top:0.5rem; color:#264653;}
+
+/* ===== Contact Section ===== */
+.contact-form{max-width:600px; margin:auto; display:flex; flex-direction:column; gap:1rem;}
+.contact-form input, .contact-form textarea{padding:0.8rem; border-radius:10px; border:1px solid #ccc; width:100%;}
+.contact-form button{padding:0.8rem 2rem; background:#2a9d8f; color:#fff; font-weight:600; border-radius:10px; transition:0.3s;}
+.contact-form button:hover{background:#1f7a70;}
+
+/* ===== Footer ===== */
+footer{background:#264653; color:#fff; text-align:center; padding:2rem 1rem;}
+
+/* Animations */
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
