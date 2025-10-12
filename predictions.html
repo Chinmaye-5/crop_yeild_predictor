@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Predictions | Silent Crop Stress Predictor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif;}
+    body{background:linear-gradient(to bottom right,#e8f5e9,#f1f8e9); overflow-x:hidden;}
+    nav {
+      position:fixed; top:0; width:100%; background:rgba(255,255,255,0.1); backdrop-filter:blur(10px);
+      display:flex; justify-content:space-between; align-items:center; padding:15px 40px; z-index:1000; transition:0.3s ease;
+    }
+    nav.scrolled{background:rgba(255,255,255,0.9); box-shadow:0 2px 10px rgba(0,0,0,0.1);}
+    .logo{font-size:1.4rem;font-weight:600;color:#2e7d32;cursor:pointer;}
+    .nav-links{display:flex; gap:25px;}
+    .nav-links a{ text-decoration:none; color:white; font-weight:500; transition:0.3s;}
+    nav.scrolled .nav-links a{ color:#2e7d32;}
+    .nav-links a:hover{ color:#a5d6a7;}
+
+    .container{padding:120px 40px 40px; max-width:600px; margin:0 auto; background:white; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+    h2{text-align:center; color:#2e7d32; margin-bottom:20px;}
+    input, select, button{width:100%; padding:12px; margin:10px 0; border-radius:8px; border:1px solid #ccc; font-size:1rem;}
+    button{background:#4caf50; color:white; border:none; cursor:pointer; transition:0.3s;}
+    button:hover{background:#3e8e41;}
+    .result{margin-top:20px; padding:10px; background:#e7f7e7; border-left:5px solid #4caf50; display:none;}
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="logo" onclick="window.location.href='index.html'">🌿 SilentCrop</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#crops">Crops</a>
+      <a href="prediction.html">Predictions</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h2>Crop Stress & Yield Prediction</h2>
+    <form id="predictionForm">
+      <select id="crop" required>
+        <option value="">Select Crop</option>
+        <option value="rice">Rice</option>
+        <option value="wheat">Wheat</option>
+        <option value="maize">Maize</option>
+        <option value="cotton">Cotton</option>
+      </select>
+      <input type="number" id="temperature" placeholder="Temperature (°C)" required>
+      <input type="number" id="rainfall" placeholder="Rainfall (mm)" required>
+      <select id="soil" required>
+        <option value="">Select Soil Type</option>
+        <option value="sandy">Sandy</option>
+        <option value="clay">Clay</option>
+        <option value="loamy">Loamy</option>
+      </select>
+      <button type="submit">Predict</button>
+    </form>
+
+    <div class="result" id="result">
+      <h3>Prediction Result:</h3>
+      <p id="predictionText"></p>
+    </div>
+  </div>
+
+  <script>
+    window.addEventListener("scroll", function(){
+      const navbar=document.getElementById("navbar");
+      if(window.scrollY>50) navbar.classList.add("scrolled");
+      else navbar.classList.remove("scrolled");
+    });
+
+    const form=document.getElementById('predictionForm');
+    const resultDiv=document.getElementById('result');
+    const predictionText=document.getElementById('predictionText');
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const crop=document.getElementById('crop').value;
+      const temp=document.getElementById('temperature').value;
+      const rainfall=document.getElementById('rainfall').value;
+      const soil=document.getElementById('soil').value;
+
+      // Mock prediction
+      predictionText.textContent=`Predicted status for ${crop} with temperature ${temp}°C, rainfall ${rainfall}mm, and soil ${soil} is GOOD.`;
+      resultDiv.style.display='block';
+    });
+  </script>
+</body>
+</html>

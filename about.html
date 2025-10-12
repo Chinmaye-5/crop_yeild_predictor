@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Silent Crop Stress Predictor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif;}
+    body{background:#f1f8e9; color:#2e7d32;}
+
+    /* Navbar */
+    nav {
+      position:fixed; top:0; width:100%; background:rgba(255,255,255,0.9);
+      display:flex; justify-content:space-between; align-items:center;
+      padding:15px 40px; z-index:1000; box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+    .logo{font-size:1.4rem;font-weight:600;color:#2e7d32; cursor:pointer;}
+    .nav-links{display:flex; gap:25px;}
+    .nav-links a{ text-decoration:none; color:#2e7d32; font-weight:500; transition:0.3s;}
+    .nav-links a:hover{ color:#4caf50;}
+
+    /* Hero Section */
+    .hero{
+      height:50vh; width:100%; background:#a5d6a7;
+      display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:20px;
+    }
+    .hero h1{font-size:2.5rem;margin-bottom:1rem;}
+    .hero p{font-size:1.2rem; max-width:600px;}
+
+    /* About Section */
+    .about-content{
+      max-width:900px; margin:50px auto; padding:20px;
+      background:#fff; border-radius:15px; box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+    .about-content h2{margin-bottom:15px; text-align:center;}
+    .about-content p{margin-bottom:15px; line-height:1.6; font-size:1rem;}
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo" onclick="location.href='index.html'">🌿 SilentCrop</div>
+    <div class="nav-links">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#crops">Crops</a>
+      <a href="prediction.html">Predictions</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>About SilentCrop</h1>
+    <p>AI-driven crop stress detection to help farmers maximize yield and prevent hidden stress in crops.</p>
+  </section>
+
+  <!-- About Content -->
+  <section class="about-content">
+    <h2>Our Mission</h2>
+    <p>SilentCrop aims to empower farmers with cutting-edge AI technology to detect crop stress early, improve yields, and ensure food sustainability.</p>
+    
+    <h2>How It Works</h2>
+    <p>By analyzing soil moisture, temperature, and humidity data, our AI model predicts hidden crop stress and provides actionable recommendations.</p>
+
+    <h2>Contact</h2>
+    <p>For collaboration or queries, reach out at <strong>contact@silentcrop.com</strong> or call <strong>+91-1234567890</strong>.</p>
+  </section>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rice – Silent Crop Stress Predictor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif; }
+    body { background-color: #f1f8e9; color: #333; line-height: 1.7; }
+
+    /* Navbar */
+    nav {
+      position: fixed; top: 0; width: 100%;
+      background: rgba(255,255,255,0.9); backdrop-filter: blur(8px);
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 15px 40px; z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .logo { font-size: 1.4rem; font-weight: 600; color: #2e7d32; cursor: pointer; }
+    .nav-links { display: flex; gap: 25px; }
+    .nav-links a { text-decoration: none; color: #2e7d32; font-weight: 500; transition: 0.3s; }
+    .nav-links a:hover { color: #66bb6a; }
+
+   /* Header Image */
+.header {
+  width: 100%;
+  height: 60vh;
+  background: url('rice.jpg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+}
+
+    .header h1 { font-size: 3rem; }
+
+    /* Content */
+    .content { max-width: 1000px; margin: 100px auto 60px; padding: 20px; }
+    .section { margin-bottom: 40px; }
+    .section h2 { color: #2e7d32; margin-bottom: 10px; }
+    .tips { background: #e8f5e9; padding: 15px 20px; border-left: 5px solid #43a047; border-radius: 10px; }
+
+    /* Button */
+    .btn {
+      display: inline-block; background: #43a047; color: #fff;
+      padding: 10px 25px; border-radius: 25px; text-decoration: none;
+      transition: 0.3s ease; margin-top: 20px;
+    }
+    .btn:hover { background: #2e7d32; transform: scale(1.05); }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo" onclick="window.location.href='index.html'">🌿 SilentCrop</div>
+    <div class="nav-links">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#crops">Crops</a>
+      <a href="prediction.html">Predictions</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+
+  <header class="header">
+    <h1>Rice Cultivation Guide</h1>
+  </header>
+
+  <div class="content">
+    <div class="section">
+      <h2>🌾 Introduction</h2>
+      <p>Rice is a staple food for more than half the world’s population. It thrives in tropical and subtropical climates, and requires abundant water and fertile soil. India is one of the leading producers and consumers of rice globally.</p>
+    </div>
+
+    <div class="section">
+      <h2>🌱 Ideal Conditions</h2>
+      <ul>
+        <li><b>Soil:</b> Fertile clayey loam with good water retention.</li>
+        <li><b>Temperature:</b> 20°C to 37°C.</li>
+        <li><b>Rainfall:</b> 100–200 cm annually or controlled irrigation.</li>
+        <li><b>Season:</b> Kharif (June–October) and Rabi (November–April).</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>🚨 Common Stress & Loss Causes</h2>
+      <ul>
+        <li>Water scarcity or irregular irrigation.</li>
+        <li>Pest attacks like Brown Planthopper and Stem Borer.</li>
+        <li>Diseases like Rice Blast and Bacterial Leaf Blight.</li>
+        <li>Nutrient deficiencies or excess nitrogen use.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>💡 Improvement & Prevention Tips</h2>
+      <div class="tips">
+        <ul>
+          <li>Use disease-resistant varieties (e.g., IR64, Swarna, MTU1010).</li>
+          <li>Adopt System of Rice Intensification (SRI) method for higher yield.</li>
+          <li>Maintain proper spacing (20x20 cm) for better aeration.</li>
+          <li>Use organic fertilizers and balanced NPK application.</li>
+          <li>Monitor pest presence using pheromone traps and avoid over-irrigation.</li>
+        </ul>
+      </div>
+    </div>
+
+    <a href="predictions.html" class="btn">Go to Prediction →</a>
+  </div>
+</body>
+</html>
