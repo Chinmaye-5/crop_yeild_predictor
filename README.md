@@ -1,96 +1,79 @@
-🌿 Silent Crop Stress Predictor
-📌 Overview
+# 🌿 Silent Crop Stress Predictor
 
-The Silent Crop Stress Predictor is a smart web application designed to help farmers and researchers identify early signs of crop stress using AI-powered insights.
-It predicts crop health, yield possibilities, and provides real-time updates to support sustainable farming decisions.
+## 📌 Overview
 
+The Silent Crop Stress Predictor is a web application that helps farmers and researchers identify early signs of crop stress and estimate crop yield using a trained machine learning model. It combines a Flask backend serving predictions from a stacked ensemble regression model with a responsive multi-page frontend covering major crops (Rice, Wheat, Maize, Cotton).
 
-Home: Overview of the platform.
+**Live demo:** https://chinmaye-5.github.io/crop_yeild_predictor/
 
-Join Us: Encourages collaboration with farmers and agricultural experts.
+## 🧠 How It Works
 
-Crops: Displays various crop types (Rice, Wheat, Maize, Cotton, etc.).
+- A **stacked ensemble regression model** (`stacked_crop_yield_model.pkl`) is trained on crop-specific data and loaded by the Flask backend at runtime.
+- The Flask app (`app.py`) exposes the model's predictions to the frontend, taking in crop-relevant inputs and returning yield/stress estimates.
+- The frontend renders crop-specific pages (rice, wheat, maize, cotton) so results are shown in a farmer-friendly, per-crop layout rather than a single generic form.
 
-Predictions: Displays AI predictions and analysis results.
+## 🧑‍💻 Tech Stack
 
-About: Explains project mission, goals, and contact details.
+| Layer | Tools Used |
+|---|---|
+| Backend | Python, Flask |
+| Machine Learning | Scikit-learn (stacked ensemble regressor), Pickle for model serialization |
+| Frontend | HTML5, CSS3, JavaScript |
+| Styling | Custom CSS |
+| Hosting | GitHub Pages (frontend) |
 
-🧑‍💻 Tech Stack
-Category	Tools Used
-Frontend	HTML5, CSS3, JavaScript
-Styling	Custom CSS (Poppins font)
-Hosting	GitHub Pages / Netlify
-Optional Extensions	Node.js (for future backend integration)
-⚙️ Features
+## ⚙️ Features
 
-✅ Modern UI with smooth navigation
-✅ Crop-wise prediction pages (Rice, Wheat, Maize, Cotton)
-✅ Navigation bar with working internal links
-✅ Responsive design for desktop and mobile
-✅ Easy to host on GitHub Pages
+- ✅ Trained ML model predicting crop yield/stress from input features
+- ✅ Crop-wise prediction pages (Rice, Wheat, Maize, Cotton)
+- ✅ Clean navigation across Home, Crops, Predictions, and About sections
+- ✅ Responsive design for desktop and mobile
+- ✅ Market impact insights alongside yield predictions
 
-🪴 Folder Structure
-frontend/
+## 🪴 Project Structure
+
+```
+crop_yeild_predictor/
 │
-├── index.html
-├── about.html
-├── crops.html
-├── predictions.html
-├── rice.html
-├── wheat.html
-├── maize.html
-├── cotton.html
+├── app.py                          # Flask backend serving model predictions
+├── stacked_crop_yield_model.pkl    # Trained stacked ensemble ML model
+├── requirements.txt                # Python dependencies
 │
-├── /images
-│   ├── rice.png
-│   ├── wheat.png
-│   ├── maize.png
-│   ├── cotton.png
+├── index.html                      # Home page
+├── about.html                      # Project mission and goals
+├── crops.html                      # Crop overview
+├── predictions.html                # Prediction results page
+├── rice.html / wheat.html / maize.html / cotton.html
 │
-└── /styles
-    └── style.css
+├── script.js                       # Frontend interactivity
+├── style.css                       # Styling
+└── *.jpg                           # Crop and UI images
+```
 
-🚀 How to Run Locally
+## 🚀 Running Locally
 
-Download or clone the repository:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Chinmaye-5/crop_yeild_predictor.git
+   cd crop_yeild_predictor
+   ```
 
-git clone https://github.com/<your-username>/silent-crop-predictor.git
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
+3. Run the Flask app:
+   ```bash
+   python app.py
+   ```
 
-Navigate to the folder:
+4. Open your browser to the local address shown in the terminal (typically `http://127.0.0.1:5000`).
 
-cd silent-crop-predictor/frontend
+## 🌐 Deployment
 
+The static frontend is deployed via GitHub Pages. The Flask backend and ML model run separately for local prediction serving.
 
-Open index.html in your browser:
+## 🤝 Contributors
 
-start index.html   # Windows
-open index.html    # macOS
-
-🌐 Deployment (GitHub Pages)
-
-Push your code to GitHub
-
-Go to Settings → Pages
-
-Select main branch → /(root)
-
-Click Save
-
-Your project will be live at:
-
-https://<your-username>.github.io/silent-crop-predictor/
-
-🤝 Contributing
-
-If you’d like to contribute to improving this project:
-
-Fork the repository
-
-Create a new branch
-
-Commit your changes
-
-Submit a pull request
-***live site ****
-https://shetty-ananya-raju.github.io/crop_yeild_predictor/
+This project was built collaboratively. Contributions, issues, and pull requests are welcome — fork the repo, create a branch, and submit a PR.
